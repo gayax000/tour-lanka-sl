@@ -4,8 +4,6 @@ client/node_modules/
 server/node_modules/
 
 # Environment Variables & Secrets (Database Passwords protect කිරීමට)
-.env
-.env.local
 server/.env
 
 # Production Build Folders
@@ -20,3 +18,4 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 Thumbs.db
+config.bat
